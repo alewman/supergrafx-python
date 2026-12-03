@@ -1,6 +1,10 @@
 <!-- SPDX-License-Identifier: MIT -->
 # supergrafx-python
 
+> **Lineage:** pcengine-python (the base board) → **supergrafx-python** → supergrafx-rust →
+> play-pce · fixes start in supergrafx-python and flow down by merges ·
+> [family charter](https://github.com/alewman/emulator-lineage/blob/main/docs/charter.md)
+
 A readable, pure-Python **NEC SuperGrafx** (1989), built as an **add-on to
 [pcengine-python](https://github.com/alewman/pcengine-python)**: the base board runs the HuC6280, the VCE, the PSG and one VDC;
 this repository adds what the SuperGrafx has beyond a PC Engine, through the base board's documented
@@ -23,10 +27,11 @@ python -m venv .venv-pypy   # PyPy 3.11 is the platform; CPython works for the t
 .venv-pypy/bin/python -m pytest -q
 ```
 
-The base board is pinned by its git commit in `pyproject.toml` (on `main` now 03ac699, the base
-board's clean rewrite of 2026-11-19 (3318027) and the crop of a display that starts before the
-row, not yet pushed: install it from a local clone as
-[docs/restart.md](docs/restart.md) says); `docs/start-here.md` says which sockets are used and why a board change was needed.
+The base board is pinned by its git commit in `pyproject.toml` (`2a3768f`, pcengine-python's
+history reset of 03ac699's board, the clean rewrite of 2026-11-19 plus the crop of a display that
+starts before the row; on GitHub, so a plain install fetches it; [docs/restart.md](docs/restart.md)
+has the repins). Every rung with its command, count and date is in
+[docs/status.md](docs/status.md); `docs/start-here.md` says which sockets are used and why a board change was needed.
 HuCards are bring-your-own, read in place by path, never committed.
 
 ```python
