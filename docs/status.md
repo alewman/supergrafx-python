@@ -19,6 +19,7 @@ boxes, tier 5; nothing here ran on a real console.
 | Rung | Command | Count | Commit, date |
 | --- | --- | --- | --- |
 | Quick suite, today | `pytest -q` | 44 passed; CPython 3.14.4, the repository's `.venv` (base board installed at `03ac699`, core at `6ce348e`: the trees main pins as `2a3768f` / `03d1247` after the history resets; not a fresh install from the pins) | `29e90f6` (the SPDX headers), 2026-12-02 |
+| Quick suite, the base board on the HuC6270 core (repin to pcengine-python `2ce9079`, huc6270-python `bd8ac38`) | `PYTHONPATH=<base tree>/src pytest -q`, the base at `96f132e` (before) and `2ce9079` (after) | 44 passed before and after, CPython 3.14.4 and PyPy 7.3.23 | 2026-12-07 |
 | Quick suite, PyPy and CPython | `pytest -q` | 44 passed | on base `03ac699`, 2026-11-19 |
 | Five library cards, frame 300, rows against Mesen2 / Beetle PCE (OBSERVED, emulator tier) | m6-record.md, "Pictures" | 1.0000 / 1.0000 on four; Granzort 0.9959 / 1.0000 (C-MESEN1, row 0) | on base `03ac699`, 2026-11-19 (run `base-03ac699-2026-11-19`) |
 | Daimakaimura past the title, `run@400+10 run@700+10`, frames 800, 1000, 1600 | m6-record.md | 1.0000 / 1.0000 at each | on base `3318027`, 2026-11-19 (not rerun on `03ac699`, which changes no line the library reaches) |
