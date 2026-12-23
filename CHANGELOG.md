@@ -1,7 +1,8 @@
 <!-- SPDX-License-Identifier: MIT -->
 # Changelog
 
-Releases are git tags. Not on PyPI (the base board is pinned by git commit).
+Releases were git tags; none exists since the history reset of 2026-11-21 (noted 2026-12-22),
+so install the main line or a commit. Not on PyPI (the base board is pinned by git commit).
 
 ## Unreleased
 

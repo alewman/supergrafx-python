@@ -1,6 +1,10 @@
 <!-- SPDX-License-Identifier: MIT -->
 # Clean rewrite (2026-11-19)
 
+> **History.** A dated record (2026-11-19 to 2026-11-20), kept as it was written; its install
+> commands from local clones are no longer needed. The current pins and counts are in
+> [status.md](status.md); where they differ, status.md is right.
+
 The provenance audit of 2026-11-13 ([provenance.md](provenance.md)) found nothing in this add-on
 that follows GPL code, but two facts whose only stated source was GPL source that had been read:
 the window origin (U-SGX1) and what shows where both VDC pixels are transparent (U-SGX5). This

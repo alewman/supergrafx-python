@@ -1,6 +1,11 @@
 <!-- SPDX-License-Identifier: MIT -->
 # Milestone 6 record: the SuperGrafx
 
+> **History.** The record of the build (2026-11-05), with dated additions up to 2026-11-19, kept
+> as it was written. The current counts and pins are in [status.md](status.md) and the rewrite of
+> 2026-11-19 in [restart.md](restart.md); where they differ, they are right. Its table of open
+> items (the C and U entries) is still the current list.
+
 Date 2026-11-05. Pins: `pcengine-python` 009d1ee (807a366 + issue 0001 as 5d9dc86 + the M6 status docs), which brings
 `huc6280-python` a379416. Local repository, nothing pushed (the status on that date; on GitHub
 since 2026-11-11, and the pins have moved: see `pyproject.toml`). Tiers as in the base board's
